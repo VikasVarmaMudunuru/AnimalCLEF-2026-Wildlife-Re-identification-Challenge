@@ -1,0 +1,1 @@
+# AnimalCLEF-2026-Wildlife-Re-identification-Challenge-Hac
