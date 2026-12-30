@@ -5,25 +5,6 @@ The objective of this competition is to develop a model capable of discovering (
 
 For testing, we have curated a dataset consisting of data of four species: (i) 🐆 Eurasian lynxes (Czech Republic), (ii) 🦎 salamanders (Czech Republic), (iii)🐢 loggerhead sea turtles (Zakynthos, Greece), and (iv) 🦎 Texas horned lizards (Texas, USA). The first three datasets are the same as in the previous AnimalCLEF edition. The last dataset is new.
 
-The test dataset is split into two main subsets:
-
-📂 Train – Contains labelled data about the individuals. It is not always present, which mimics the intended behaviour to cluster a new database of images.
-🔍 Test – Consists of images for clustering, where the task is to create clusters, each corresponding to one individual animal.
-File Structure
-The dataset is organised into structured directories to allow easy access and processing. It consists of labelled images for known individuals (Train) and unlabeled images (Test) that require clustering, metadata, and a sample submission file.
-
-📂 images/{LynxID2025, SalamanderID2025, SeaTurtleID2022, TexasHornedLizards}/train/ – Contains labelled images of known individuals, serving as the reference set.
-🔍 images/{LynxID2025, SalamanderID2025, SeaTurtleID2022, TexasHornedLizards}/test/ – Contains images to be clustered.
-📄 metadata.csv – Provides dataset metadata, including training-test splits and individual identities.
-📑 sample_submission.csv – A sample submission file illustrating the required format for predictions.
-Data loading and description
-Please check the provided notebook. The simplest way of loading the dataset is via the wildlife-datasets package via
-
-from wildlife_datasets.datasets import AnimalCLEF2026
-
-dataset = AnimalCLEF2026(root)
-This is the dataset with metadata
-
 dataset.metadata
 containing the following columns:
 
